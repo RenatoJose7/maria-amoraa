@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápio | Maria Amora Cookies</title>
+  <meta name="description" content="Veja os sabores de cookies, brownies, boxes e bebidas da Maria Amora Cookies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items"><span>Fornadas de quarta a domingo</span><span class="desktop-only">•</span><span class="desktop-only">Retirada: <b>Rua Salvador Gianetti, 412 • Guaianases</b></span></div>
+      <span>Delivery na Zona Leste</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="Maria Amora Cookies — início"><span class="logo-mark" aria-hidden="true"><img src="assets/brand/mark.svg" alt=""></span><span class="logo-wordmark"><strong>Maria Amora</strong><small>cookies • guaianases</small></span></a>
+      <button class="mobile-trigger" type="button" data-mobile-trigger aria-controls="navigation" aria-expanded="false" aria-label="Abrir menu"><span></span></button>
+      <div class="nav-links" id="navigation">
+        <a href="cardapio.html" class="active">Cardápio</a>
+        <a href="presentes.html">Presentes e eventos</a>
+        <a href="loja.html">Retirada e entrega</a>
+        <a href="index.html#marca">A marca</a>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-trigger" data-open-cart type="button" aria-label="Abrir sacola">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V7a5 5 0 0 1 10 0v2M4.5 9h15l-1 11h-13z"/></svg>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+        <a class="button primary small" data-whatsapp data-message="Oi! Vim pelo site e quero fazer um pedido na Maria Amora Cookies.">Fazer pedido</a>
+      </div>
+    </nav>
+  </header>
+<main>
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div>
+        <p class="eyebrow">Cardápio</p>
+        <h1>Cardápio de hoje</h1>
+        <p class="lead">A vitrine muda conforme a fornada. Antes de pagar, confirme os sabores disponíveis, o horário de retirada ou a taxa de entrega.</p>
+      </div>
+      <figure class="page-hero-photo"><img src="assets/images/melted-cookie.webp" alt="Cookie de chocolate partido"></figure>
+    </div>
+  </section>
+  <section class="section" id="doces">
+    <div class="container">
+      <div class="filters" aria-label="Filtrar cardápio">
+        <button class="filter-button active" type="button" data-filter="all">Todos</button>
+        <button class="filter-button" type="button" data-filter="cookies">Cookies</button>
+        <button class="filter-button" type="button" data-filter="boxes">Boxes</button>
+        <button class="filter-button" type="button" data-filter="doces">Doces</button>
+        <button class="filter-button" type="button" data-filter="bebidas">Bebidas</button>
+      </div>
+      <div class="product-grid" data-product-list data-filter-grid></div>
+      <div class="allergens"><strong>Informação importante:</strong> nossos produtos podem conter leite, ovos, trigo, soja, amendoim e castanhas. Para restrições ou alergias, confirme os ingredientes antes do pedido.</div>
+    </div>
+  </section></main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><img src="assets/brand/mark.svg" alt=""></span><span class="logo-wordmark"><strong>Maria Amora</strong><small>cookies • guaianases</small></span></a>
+        <p>Cookies grandes, brownies e caixas para presente produzidos em pequenas fornadas na Zona Leste de São Paulo.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Cardápio</h3>
+        <a href="cardapio.html">Sabores da semana</a>
+        <a href="presentes.html">Boxes para presente</a>
+        <a href="presentes.html">Eventos e empresas</a>
+        <a href="loja.html">Como pedir</a>
+      </div>
+      <div class="footer-links">
+        <h3>Atendimento</h3>
+        <a data-whatsapp data-message="Oi! Quero tirar uma dúvida sobre os pedidos da Maria Amora Cookies.">Falar no WhatsApp</a>
+        <a data-map-link target="_blank" rel="noopener">Área de retirada</a>
+        <a href="loja.html">Prazos e entregas</a>
+        <a href="CREDITOS-IMAGENS.txt" target="_blank">Crédito das fotos</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Informações</h3>
+        <p><strong data-pickup-text>Rua Salvador Gianetti, 412 • Guaianases</strong><br><span data-hours></span><br>Pedidos confirmados por WhatsApp</p>
+        <a class="button light small" data-whatsapp data-message="Oi! Gostaria de ver os sabores disponíveis hoje.">Ver disponibilidade de hoje</a>
+      </div>
+    </div>
+    <div class="container footer-note">
+      <span>© 2026 Maria Amora Cookies. Todos os direitos reservados.</span>
+      <span>Produção artesanal • Guaianases, São Paulo</span>
+    </div>
+  </footer>
+  <aside class="drawer" data-drawer aria-label="Sacola de compras" aria-hidden="true">
+    <div class="drawer-head"><h2>Sua sacola</h2><button class="close-button" data-close-cart type="button" aria-label="Fechar">×</button></div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total estimado</span><span data-cart-total>R$ 0,00</span></div>
+      <button class="button primary" data-checkout type="button">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+  <div class="backdrop" data-backdrop></div>
+  <div class="toast" data-toast role="status"></div>
+</body>
+</html>

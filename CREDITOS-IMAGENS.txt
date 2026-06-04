@@ -1,0 +1,30 @@
+FOTOGRAFIAS REAIS UTILIZADAS — UNSPLASH
+Licença: Unsplash License. Consulte os termos atuais do Unsplash antes de publicar comercialmente.
+
+1) Cookies on the box — Prateek Katyal
+   Página original: https://unsplash.com/photos/cookies-on-the-box-q7fMY7kBBz8
+   Arquivo no projeto: assets/images/hero-box.webp
+
+2) Close-up photo of baked cookies — Jennifer Pallian / Foodess
+   Página original: https://unsplash.com/photos/close-up-photo-of-baked-cookies-OfdDiqx8Cz8
+   Arquivo no projeto: assets/images/melted-cookie.webp
+
+3) Cookies in box — Alex Haney
+   Página original: https://unsplash.com/photos/cookies-in-box-VG8EzXkDkdw
+   Arquivo no projeto: assets/images/assorted-box.webp
+
+4) Cookies — Eiliv Aceron
+   Página original: https://unsplash.com/photos/cookies-5cVa82Bx6gc
+   Arquivo no projeto: assets/images/stack-cookies.webp
+
+5) A dessert in a jar on a table — Dreamer Dude
+   Página original: https://unsplash.com/photos/a-dessert-in-a-jar-on-a-table-tS7G0MQLyNQ
+   Arquivo no projeto: assets/images/milkshake.webp
+
+6) White ice cream on brown cookie — Kobby Mendez
+   Página original: https://unsplash.com/photos/white-ice-cream-on-brown-cookie-idTwDKt2j2o
+   Arquivo no projeto: assets/images/brownie-sundae.webp
+
+7) Sliced baked brownies on foiled tray — Toa Heftiba
+   Página original: https://unsplash.com/photos/sliced-baked-brownies-on-foiled-tray-WPRuXYLNY68
+   Arquivo no projeto: assets/images/brownie.webp

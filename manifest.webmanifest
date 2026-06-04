@@ -1,0 +1,9 @@
+{
+  "name": "Maria Amora Cookies",
+  "short_name": "Maria Amora",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FBF4E6",
+  "theme_color": "#45572C",
+  "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maria Amora Cookies | Cookies artesanais em Guaianases</title>
+  <meta name="description" content="Cookies artesanais, brownies e caixas para presente com retirada em Guaianases e entrega na Zona Leste de São Paulo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items"><span>Fornadas de quarta a domingo</span><span class="desktop-only">•</span><span class="desktop-only">Retirada: <b>Rua Salvador Gianetti, 412 • Guaianases</b></span></div>
+      <span>Delivery na Zona Leste</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="Maria Amora Cookies — início"><span class="logo-mark" aria-hidden="true"><img src="assets/brand/mark.svg" alt=""></span><span class="logo-wordmark"><strong>Maria Amora</strong><small>cookies • guaianases</small></span></a>
+      <button class="mobile-trigger" type="button" data-mobile-trigger aria-controls="navigation" aria-expanded="false" aria-label="Abrir menu"><span></span></button>
+      <div class="nav-links" id="navigation">
+        <a href="cardapio.html">Cardápio</a>
+        <a href="presentes.html">Presentes e eventos</a>
+        <a href="loja.html">Retirada e entrega</a>
+        <a href="index.html#marca">A marca</a>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-trigger" data-open-cart type="button" aria-label="Abrir sacola">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V7a5 5 0 0 1 10 0v2M4.5 9h15l-1 11h-13z"/></svg>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+        <a class="button primary small" data-whatsapp data-message="Oi! Vim pelo site e quero fazer um pedido na Maria Amora Cookies.">Fazer pedido</a>
+      </div>
+    </nav>
+  </header>
+<main>
+  <section class="hero hero-carousel" aria-label="Destaques da Maria Amora Cookies">
+    <article class="hero-slide hero-cover active" style="--hero-photo:url('assets/images/melted-cookie.webp')">
+      <div class="hero-shade"></div>
+      <div class="container hero-cover-content">
+        <div class="hero-panel">
+          <p class="eyebrow light">Fornadas do dia</p>
+          <h1>Cookie grande.<br>Centro macio.</h1>
+          <p class="lead">Assado no dia, com chocolate de verdade. Peça para retirar em Guaianases ou consulte a entrega para o seu bairro.</p>
+          <div class="hero-buttons">
+            <a class="button primary" href="cardapio.html">Ver cardápio de hoje</a>
+            <a class="button light" data-whatsapp data-message="Oi! Quero saber quais cookies estão disponíveis hoje.">Consultar retirada</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="hero-slide hero-cover" style="--hero-photo:url('assets/images/hero-box.webp')">
+      <div class="hero-shade"></div>
+      <div class="container hero-cover-content">
+        <div class="hero-panel">
+          <p class="eyebrow light">Presentes e encomendas</p>
+          <h1>Um presente<br>que chega bonito.</h1>
+          <p class="lead">Escolha os sabores. A gente monta a caixa, finaliza com fita e prepara para retirada ou entrega.</p>
+          <div class="hero-buttons">
+            <a class="button primary" href="presentes.html">Escolher uma caixa</a>
+            <a class="button light" data-whatsapp data-message="Oi! Quero montar uma caixa para presente.">Pedir orçamento</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="hero-slide hero-cover" style="--hero-photo:url('assets/images/brownie-sundae.webp')">
+      <div class="hero-shade"></div>
+      <div class="container hero-cover-content">
+        <div class="hero-panel">
+          <p class="eyebrow light">Na vitrine da loja</p>
+          <h1>Para comer<br>agora.</h1>
+          <p class="lead">Brownie aquecido, milk-shake de cookie e café para acompanhar. Consulte o que saiu hoje.</p>
+          <div class="hero-buttons">
+            <a class="button primary" href="cardapio.html#doces">Ver vitrine</a>
+            <a class="button light" href="loja.html">Endereço e horários</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <div class="container hero-controls hero-controls-cover">
+      <div class="dots" data-dots aria-label="Selecionar destaque"></div>
+      <div class="arrows"><button class="arrow" type="button" data-prev aria-label="Anterior">←</button><button class="arrow" type="button" data-next aria-label="Próximo">→</button></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="favorites-title">
+    <div class="container">
+      <div class="section-heading">
+        <div><p class="eyebrow">Cardápio da semana</p><h2 id="favorites-title">O que está saindo hoje</h2></div>
+        <p class="lead">Três sabores fixos e uma opção rotativa. Produção limitada para manter cada cookie recém-assado.</p>
+      </div>
+      <div class="product-grid" data-product-list data-limit="4"></div>
+      <div class="actions-center"><a class="button light" href="cardapio.html">Ver todos os produtos</a></div>
+    </div>
+  </section>
+
+  <section class="box-section">
+    <div class="container box-panel">
+      <div class="box-photo"><img src="assets/images/hero-box.webp" alt="Caixa com cookies variados"><div class="box-stamp">montado<br>por você</div></div>
+      <div class="box-content">
+        <p class="eyebrow">Presentes e encomendas</p>
+        <h2>Uma caixa pronta<br>para <em>presentear.</em></h2>
+        <p class="lead">Escolha o tamanho e os sabores. Montamos com caixa rígida, fita e cartão para mensagem curta.</p>
+        <ul class="box-options">
+          <li><strong>Box com 4 cookies</strong><span>a partir de R$ 62</span></li>
+          <li><strong>Box com 6 cookies</strong><span>a partir de R$ 88</span></li>
+          <li><strong>Pedidos para eventos</strong><span>sob orçamento</span></li>
+        </ul>
+        <a class="button primary" href="presentes.html">Montar presente</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="business-section" id="marca">
+    <div class="container business-grid">
+      <article class="story-card">
+        <img src="assets/images/brownie.webp" alt="Brownie artesanal cortado em pedaços">
+        <div class="story-copy">
+          <p class="eyebrow">A marca</p>
+          <h2>Uma doceria pequena,<br>com padrão de loja.</h2>
+          <p class="lead">A Maria Amora trabalha com um cardápio curto, fornadas controladas e montagem cuidadosa. Assim, o produto chega fresco e a experiência continua bonita do pedido à embalagem.</p>
+        </div>
+      </article>
+      <aside class="order-card">
+        <p class="eyebrow">Como comprar</p>
+        <h2>Como funciona<br>o pedido.</h2>
+        <div class="info-list">
+          <div class="info-row"><div class="info-icon">1</div><div><strong>Escolha os produtos</strong><span>Escolha os sabores disponíveis e coloque na sacola.</span></div></div>
+          <div class="info-row"><div class="info-icon">2</div><div><strong>Confirme disponibilidade</strong><span>Confirmamos estoque, retirada ou taxa de entrega.</span></div></div>
+          <div class="info-row"><div class="info-icon">3</div><div><strong data-pickup-text>Rua Salvador Gianetti, 412 • Guaianases</strong><span data-pickup-detail></span></div></div>
+        </div>
+        <div class="order-buttons">
+          <a class="button primary" data-whatsapp data-message="Oi! Gostaria de fazer um pedido para hoje.">Fazer pedido</a>
+          <a class="button light" href="loja.html">Consultar entrega</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="ribbon">
+    <div class="container ribbon-inner">
+      <h2>Precisa de cookies para uma data?</h2>
+      <p>Encomendas para presente, reuniões e pequenos eventos com antecedência.</p>
+      <a class="button" href="presentes.html">Pedir orçamento</a>
+    </div>
+  </section></main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><img src="assets/brand/mark.svg" alt=""></span><span class="logo-wordmark"><strong>Maria Amora</strong><small>cookies • guaianases</small></span></a>
+        <p>Cookies grandes, brownies e caixas para presente produzidos em pequenas fornadas na Zona Leste de São Paulo.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Cardápio</h3>
+        <a href="cardapio.html">Sabores da semana</a>
+        <a href="presentes.html">Boxes para presente</a>
+        <a href="presentes.html">Eventos e empresas</a>
+        <a href="loja.html">Como pedir</a>
+      </div>
+      <div class="footer-links">
+        <h3>Atendimento</h3>
+        <a data-whatsapp data-message="Oi! Quero tirar uma dúvida sobre os pedidos da Maria Amora Cookies.">Falar no WhatsApp</a>
+        <a data-map-link target="_blank" rel="noopener">Área de retirada</a>
+        <a href="loja.html">Prazos e entregas</a>
+        <a href="CREDITOS-IMAGENS.txt" target="_blank">Crédito das fotos</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Informações</h3>
+        <p><strong data-pickup-text>Rua Salvador Gianetti, 412 • Guaianases</strong><br><span data-hours></span><br>Pedidos confirmados por WhatsApp</p>
+        <a class="button light small" data-whatsapp data-message="Oi! Gostaria de ver os sabores disponíveis hoje.">Ver sabores disponíveis</a>
+      </div>
+    </div>
+    <div class="container footer-note">
+      <span>© 2026 Maria Amora Cookies. Todos os direitos reservados.</span>
+      <span>Produção artesanal • Guaianases, São Paulo</span>
+    </div>
+  </footer>
+  <aside class="drawer" data-drawer aria-label="Sacola de compras" aria-hidden="true">
+    <div class="drawer-head"><h2>Sua sacola</h2><button class="close-button" data-close-cart type="button" aria-label="Fechar">×</button></div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total estimado</span><span data-cart-total>R$ 0,00</span></div>
+      <button class="button primary" data-checkout type="button">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+  <div class="backdrop" data-backdrop></div>
+  <div class="toast" data-toast role="status"></div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg width="318" height="86" viewBox="0 0 318 86" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maria Amora Cookies">
+  <defs>
+    <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#FFF8ED"/><stop offset="1" stop-color="#F3E6D3"/></linearGradient>
+  </defs>
+  <g transform="translate(2 6)">
+    <circle cx="38" cy="37" r="34" fill="url(#cream)" stroke="#43572D" stroke-width="2"/>
+    <path d="M38 22c-6.5-10-21.5-6-21.5 5.9 0 10.6 13 17.1 21.5 25.6 8.5-8.5 21.5-15 21.5-25.6C59.5 16 44.5 12 38 22Z" fill="#ED95A5" opacity=".92"/>
+    <path d="M25 38c0-7.7 5.8-13.4 13-13.4 7.3 0 13 5.7 13 13.4 0 7.5-5.7 13.3-13 13.3-7.2 0-13-5.8-13-13.3Z" fill="#F4DFC4" stroke="#43572D" stroke-width="1.7"/>
+    <circle cx="33" cy="34" r="2.2" fill="#6A4432"/><circle cx="43" cy="38" r="2.4" fill="#6A4432"/><circle cx="35.5" cy="44" r="2" fill="#6A4432"/>
+  </g>
+  <g fill="#43572D">
+    <text x="83" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-1.2">Maria Amora</text>
+    <text x="85" y="64" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="3.2">COOKIES  •  GUAIANASES</text>
+  </g>
+</svg>
